@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Linktree Persuasivo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-pink-600 via-purple-700 to-black text-white flex flex-col items-center justify-start p-4">
+
+  <!-- Logo e descrição -->
+  <header class="text-center my-4 w-full max-w-sm">
+    <img src="https://cdn.discordapp.com/attachments/1410338199330492617/1410361426362765443/Lbf0z3kyJEjR44cOXLkyJEjR44cOXLkyJEjR44cOXJkiv8DS7qm3nrsyYAAAAASUVORK5CYII.png?ex=68b0bcef&is=68af6b6f&hm=728570cb4c2d91b2852ecc0ede9a8333e2f43ae10211aa01d75625ca9d161e47&" alt="Logo" class="mx-auto rounded-full shadow-lg w-24 h-24">
+    <h1 class="text-2xl font-bold mt-3">flixhot +18 vazados</h1>
+    <p class="text-base opacity-80 mt-1">🔥 Prazer proibido ao seu alcance 🔥
+Descubra conteúdos exclusivos, intensos e sem censura que você não vai encontrar em nenhum outro lugar.
+Entre agora para ter acesso ao meu mundo secreto, onde cada foto e cada vídeo é feito para provocar sua imaginação e te deixar querendo mais...</p>
+  </header>
+
+  <!-- Card 1 -->
+  <section class="bg-white/10 backdrop-blur-md rounded-2xl shadow-xl p-4 my-4 w-full max-w-sm text-center">
+    <img src="https://cdn.discordapp.com/attachments/1410338199330492617/1410361722878955520/posso_nao_ser_a_melhor_mais_estou_entre_elas..jpg?ex=68b0bd35&is=68af6bb5&hm=db09cdc6d0684a5f748a52ec9e5a5480b5775e502d34a2de00ef82d65c3fd7f0&" alt="Foto 1" class="rounded-xl mx-auto mb-3 w-full object-cover">
+    <button onclick="registrarClique(1)" class="bg-pink-500 hover:bg-pink-700 text-white font-bold py-3 px-4 rounded-xl transition-all w-full text-lg">
+      Jenifer gomes vazado 🔥
+    </button>
+    <p id="contador1" class="text-sm mt-2 opacity-80">Cliques: 0</p>
+  </section>
+
+  <!-- Card 2 -->
+  <section class="bg-white/10 backdrop-blur-md rounded-2xl shadow-xl p-4 my-4 w-full max-w-sm text-center">
+    <img src="https://cdn.discordapp.com/attachments/1410338199330492617/1410362227604852746/image.png?ex=68b0bdae&is=68af6c2e&hm=97d6a7cfac591967d7404703a8a282dcf20ce179a966813f15f3ae2eddbd0480&" alt="Foto 2" class="rounded-xl mx-auto mb-3 w-full object-cover">
+    <button onclick="registrarClique(2)" class="bg-purple-500 hover:bg-purple-700 text-white font-bold py-3 px-4 rounded-xl transition-all w-full text-lg">
+      Caroliny dreher vazados 💋
+    </button>
+    <p id="contador2" class="text-sm mt-2 opacity-80">Cliques: 0</p>
+  </section>
+
+  <script>
+    // Função para carregar contadores do localStorage
+    function carregarContadores() {
+      for (let i = 1; i <= 2; i++) {
+        let valor = localStorage.getItem("contador" + i) || 0;
+        document.getElementById("contador" + i).innerText = "Cliques: " + valor;
+      }
+    }
+
+    // Função para registrar clique
+    function registrarClique(botao) {
+      let contadorKey = "contador" + botao;
+      let valor = parseInt(localStorage.getItem(contadorKey) || 0);
+      valor++;
+      localStorage.setItem(contadorKey, valor);
+      document.getElementById(contadorKey).innerText = "Cliques: " + valor;
+      
+      // Redireciona para o Telegram
+      if (botao === 1) {
+        window.open("https://t.me/jegomax01_bot", "_blank");
+      } else if (botao === 2) {
+        window.open("https://t.me/grupovipdreher_bot", "_blank");
+      }
+    }
+
+    // Inicializa os contadores ao carregar
+    carregarContadores();
+  </script>
+</body>
+</html>
